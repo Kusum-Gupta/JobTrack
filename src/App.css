@@ -230,7 +230,7 @@ td {
   }
 
   .profile {
-    display: none;
+    display: none !important;
   }
 
   /* Main Content */
