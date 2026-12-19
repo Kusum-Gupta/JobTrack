@@ -103,9 +103,8 @@ function App() {
         </nav>
 
         <div className="profile">
-          <div className="avatar">K</div>
+          <div className="avatar">J</div>
           <div>
-            <h4>Kusum</h4>
             <p>Job Seeker</p>
           </div>
         </div>
@@ -217,3 +216,4 @@ function App() {
   );
 }
 export default App;
+
